@@ -25,5 +25,6 @@ func main() {
 
 	fmt.Println("hello look at me!")
 
-	r.Run(":8080")
+	err := r.Run(":8080")
+	fmt.Println(err)
 }
